@@ -1,0 +1,11 @@
+maze 1: 305 variables, 2175 constraints (115 equalities), min-curvature 5.641 s; sqp_tr unchanged, up to 1000 steps, 1 BLAS thread
+start z0(3.0): violation 1.00e+01, worst [('end', 7.999999999999986), ('limits+tube', 0.22178618853943988), ('junction', 0.06300758737221646), ('goal', 0.00013538769580279109)]
+start: 434 steps, 301 s, T 5.6921 s (+0.91%), violation 1.2e+01, restorations 162, first feasible 316 steps
+   last log line: it 433: T 5.69215 s, violation 1.2e+01, restoration, rejected, |d| 8.7e-10, Delta 5.8e-11, 301.29 s
+   KKT: active rows 184 (115 equalities) for 305 variables, rank 181, smallest/largest singular value 1.0e-16, stationarity residual 1.6e+02 (0 = optimal), worst violations [('junction', 4.925644598503283), ('limits+tube', 3.2197777561718226), ('goal', 9.536711700341982e-07)]
+nudged 1e-9 seed 1: 1000 steps, 355 s, T 5.5934 s (-0.84%), violation 5.6e-04, restorations 10, first feasible never
+   last log line: it 990: T 5.59347 s, violation 5.6e-04, QP, accepted, |d| 5.0e-04, Delta 3.1e-02, 352.54 s
+   KKT: active rows 263 (115 equalities) for 305 variables, rank 254, smallest/largest singular value 9.6e-17, stationarity residual 1.8e+07 (0 = optimal), worst violations [('junction', 0.00028786223595034244), ('limits+tube', 2.6612447783236348e-05)]
+nudged 1e-9 seed 2: 1000 steps, 424 s, T 5.5914 s (-0.88%), violation 3.8e-05, restorations 19, first feasible never
+   last log line: it 990: T 5.59145 s, violation 3.7e-05, QP, accepted, |d| 7.0e-05, Delta 4.9e-04, 420.75 s
+   KKT: active rows 264 (115 equalities) for 305 variables, rank 254, smallest/largest singular value 9.4e-17, stationarity residual 9.5e+04 (0 = optimal), worst violations [('junction', 3.0405139625599986e-05)]

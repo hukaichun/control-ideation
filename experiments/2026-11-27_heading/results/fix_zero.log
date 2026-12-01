@@ -1,0 +1,17 @@
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+maze 2, heading zero: 2 pieces, 152 variables, 1703 rows (20 equalities) | build + compile 92 s | start: T 2.323 s, violation sum 8.29e+00 max 9.71e-01, active 22, rank 22
+
+******************************************************************************
+This program contains Ipopt, a library for large-scale nonlinear optimization.
+ Ipopt is released as open source code under the Eclipse Public License (EPL).
+         For more information visit https://github.com/coin-or/Ipopt
+******************************************************************************
+
+   Jacobian structure 134521 nonzeros, Hessian upper triangle 11628; passed sparse
+   IPOPT (exact Hessian): Solve_Succeeded after 48 iterations, 8 s | T 2.4460 s (+4.57% vs reference plan 2.339 s) | violation sum 3.8e-08 max 9.3e-09 | active 129, rank 122 (DEPENDENT)
+   IPOPT time by part (wall s / calls): nlp_f 0.0/51, nlp_g 0.1/51, nlp_grad_f 0.1/100, nlp_hess_l 2.2/48, nlp_jac_g 3.5/50
+   our constraints: 1 ms per call
+   our Jacobian: 9 ms per call
+   our Hessian: 41 ms per call
+   Jacobian (1703, 152), nonzeros 29401 of 258856 (11.4%)
+   heading coefficients range [0, 0] deg

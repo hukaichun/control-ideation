@@ -16,7 +16,7 @@ import numpy as np
 from sqp2 import qp, theta
 
 
-def solve(P, z, max_it=300, tol=1e-8, log=print, delta0=1.0, dmax=10.0):
+def solve(P, z, max_it=300, tol=1e-8, log=print, delta0=1.0, dmax=10.0, feas_tol=1e-6):
     lb, ub = P.bounds_g()
     lo, hi = P.bounds_z()
     S = P.scale()
@@ -29,6 +29,7 @@ def solve(P, z, max_it=300, tol=1e-8, log=print, delta0=1.0, dmax=10.0):
     beta, sigma = 0.99, 0.1
     D = delta0
     nrest = 0
+    t_feas, it_feas = None, None
     for it in range(max_it):
         J = P.jac(z) * S[None, :]
         gT = np.asarray(P.gradT(z)) * S
@@ -86,9 +87,11 @@ def solve(P, z, max_it=300, tol=1e-8, log=print, delta0=1.0, dmax=10.0):
                 D = min(2 * D, dmax)
         else:
             D = D / 2
+        if t_feas is None and theta(g, lb, ub) < feas_tol:
+            t_feas, it_feas = time.perf_counter() - t0, it + 1
         if it % 10 == 0 or not ok:
             log(f"      it {it:3d}: T {T:.5f} s, violation {theta(g, lb, ub):.1e}, {kind}, {'accepted' if ok else 'rejected'}, "
                 f"|d| {step:.1e}, Delta {D:.1e}, {time.perf_counter() - t0:.2f} s")
         if (ok and step < tol and theta(g, lb, ub) < 1e-7) or D < 1e-10:
             break
-    return z, dict(it=it + 1, t=time.perf_counter() - t0, T=T, viol=theta(g, lb, ub), restorations=nrest)
+    return z, dict(it=it + 1, t=time.perf_counter() - t0, T=T, viol=theta(g, lb, ub), restorations=nrest, t_feas=t_feas, it_feas=it_feas)

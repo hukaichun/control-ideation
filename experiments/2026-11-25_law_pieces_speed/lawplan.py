@@ -30,7 +30,23 @@ def r_derivs(q1, q2, q3, q4, Q0, Q1, Q2, Q3):
 
 
 def limits(*a):
-    return JP.sample_limits(*a[:4], *r_derivs(*a))
+    """physical limits, smooth everywhere (squared where a norm would have no derivative at 0, e.g. straight flight:
+    |f x j| = 0 and |N| = 0 there gave NaN derivatives):
+        15^2 - |w|^2 [rad^2/s^2],  c_max - c [m/s^2],  (T_max - m c/4)^2 - tq^2 and (m c/4)^2 - tq^2 [N^2]
+    (row 2 keeps T_max - m c/4 >= 0; m c/4 >= 0 always), tq = sqrt2 J |w'| / (4 l) the worst-heading rotor share."""
+    q1, q2, q3, q4 = a[:4]
+    r0, r1, r2, r3 = r_derivs(*a)
+    f = q2 * r0 + q1 * r1 / 2 + jnp.array([0.0, 0, JP.G])
+    fx = q3 * r0 + 1.5 * q2 * r1 + 0.5 * q1 * r2
+    fxx = q4 * r0 + 2.5 * q3 * r1 + 2 * q2 * r2 + 0.5 * q1 * r3
+    s = r0 * fxx + r1 * fx / 2
+    ff = f @ f
+    c = jnp.sqrt(ff)
+    A = jnp.cross(f, fx)
+    N = jnp.cross(f, s) * ff - 2 * r0 * A * (f @ fx)
+    w2 = r0 * (A @ A) / ff ** 2
+    tq2 = 2 * JP.JXY ** 2 * (N @ N) / ff ** 4 / (16 * JP.ARM ** 2)
+    return jnp.array([JP.WMAX ** 2 - w2, JP.CMAX - c, (JP.TMAX - JP.MASS * c / 4) ** 2 - tq2, (JP.MASS * c / 4) ** 2 - tq2])
 
 
 def phys(*a):

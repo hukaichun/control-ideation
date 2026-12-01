@@ -1,0 +1,6 @@
+clean formula + line-search filter SQP (Waechter-Biegler 2006), no speed ceiling, V_START 1.0 m/s, height [1.5, 2.5] m, max 40 iterations
+maze 2: 2 pieces, 114 variables, 1135 rows (17 equalities), 113 checkpoints | build + compile 17 s | reference (min curvature, no ceiling): plan 2.339 s, flown 2.326 s
+   start: T 2.323 s, violation sum 4.50e-01 max 1.74e-01, active rows 55, rank 55 (independent)
+   end: restoration failed after 40 iterations, 3 s | T 2.4178 s (+3.37% vs reference plan) | violation sum 1.7e-01 max 5.9e-02 | optimality error E0 9.6e+02 | active rows 69, rank 69 (independent)
+   worst violation by block: limits+tube 5.9e-02, junction 4.4e-04, start 1.5e-04, goal 5.3e-06
+   solver: restoration phases 7 (29 steps), SOC 0/4, Hessian modified 11 times (delta_w max 1e+15), QP status {'PrimalInfeasible': 2, 'Solved': 36, 'AlmostSolved': 6}, filter entries 11 | time: QP 2 s, Jacobian 0 s, Hessian 0 s, constraints 0 s
