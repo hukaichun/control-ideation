@@ -1,0 +1,9 @@
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+
+******************************************************************************
+This program contains Ipopt, a library for large-scale nonlinear optimization.
+ Ipopt is released as open source code under the Eclipse Public License (EPL).
+         For more information visit https://github.com/coin-or/Ipopt
+******************************************************************************
+
+maze 2, IPOPT (exact Hessian), start const3, limits linear rotor rows: Maximum_Iterations_Exceeded after 3000 iterations, 546 s | T 2.6821 s (+14.66% vs reference plan 2.339 s) | violation sum 5.5e+00 max 2.5e+00 | active rows 35, rank 35

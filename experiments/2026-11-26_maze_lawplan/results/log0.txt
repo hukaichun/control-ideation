@@ -1,0 +1,5 @@
+maze, path + speed together (lawplan + sqp_tr), tube = corridor rectangles shrunk 0.75 m; ADAPT=True KMAX=2.0 FTOL=0.001; motor margin 0.9, V_MAX 15.0, V_START 1.0
+maze 0: path 54.7 m, 5 tube boxes, 4 pieces, 158 variables, 1099 constraints | build + compile 40.5 s | initial path inside the tube by -0.193 m (worst), its ends moved 2.9 mm onto START / GOAL | min-curvature + speed plan (fixed path): 3.981 s planned, 3.970 s flown
+   feasible (violation 3.8e-10): T 3.891 s (-2.2% vs min-curvature) | 182 SQP steps, 40.8 s, first feasible 141 steps / 27.5 s, restorations 4
+   10x finer: |w| max 16.53, torque ratio max 40.497, collective [7.1, 29.1] (max 29.1), speed max 15.0, height [0.94, 2.00] m, distance to the walls 0.555 m (CLEAR 0.5)
+   flight: goal line at 3.893 s (0.01 m from the goal), |phi| max 0.014 m, distance to the walls 0.556 m, motor saturation 0.0%, max |w| 15.1

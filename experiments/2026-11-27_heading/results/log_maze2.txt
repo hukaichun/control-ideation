@@ -1,0 +1,3 @@
+maze 2, heading as a variable: 2 pieces, 152 variables, 1703 rows (20 equalities) | build + compile 95 s | start: T 2.323 s, violation sum 8.29e+00 max 9.71e-01, active 22, rank 22
+   IPOPT (exact Hessian): Solve_Succeeded after 191 iterations, 129 s | T 2.4320 s (+3.97% vs reference plan 2.339 s) | violation sum 2.3e-08 max 8.1e-09 | active 169, rank 143 (DEPENDENT)
+   heading coefficients range [-174, 101] deg

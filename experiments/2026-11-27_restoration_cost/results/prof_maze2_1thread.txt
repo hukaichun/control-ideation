@@ -1,0 +1,6 @@
+SQP cost by part; mazes of ../2026-11-26_maze_lawplan, height [1.5, 2.5] m, max 300 steps
+maze 2: 114 variables, 1159 constraints, min-curvature reference 3.751 s
+  A one-step restoration: 255 steps, 17.6 s, violation 8.7e-08, T 3.767 s (+0.4%), first feasible 156 steps / 12.1 s, restoration steps 65
+     jac 1.2 s / 255 calls (5 ms), hess_lag 2.1 s / 255 calls (8 ms), eigh 0.2 s / 255 calls (1 ms), step QP 8.7 s / 336 calls (26 ms), restoration LP 3.1 s / 65 calls (47 ms), cons 0.6 s / 332 calls (2 ms), T 0.0 s / 332 calls (0 ms), gradT 0.0 s / 255 calls (0 ms), rest 1.6 s
+  B restoration phase: 254 steps, 16.4 s, violation 1.9e-07, T 3.767 s (+0.4%), first feasible 165 steps / 11.3 s, restoration steps 78, 9 phases
+     jac 1.2 s / 254 calls (5 ms), hess_lag 1.5 s / 185 calls (8 ms), eigh 0.1 s / 185 calls (1 ms), step QP 6.9 s / 262 calls (26 ms), restoration LP 3.8 s / 78 calls (48 ms), cons 0.6 s / 317 calls (2 ms), T 0.0 s / 317 calls (0 ms), gradT 0.0 s / 185 calls (0 ms), rest 2.3 s

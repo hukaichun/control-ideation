@@ -1,0 +1,4 @@
+maze 2, IPOPT (limited-memory Hessian) on the clean formula: Maximum_Iterations_Exceeded after 3000 iterations, 826 s | T 2.4294 s (+3.86% vs reference plan 2.339 s) | violation sum 2.9e-03 max 7.5e-04 | active rows 70, rank 70
+maze 2, IPOPT (exact Hessian) on the clean formula: Restoration_Failed after 2380 iterations, 431 s | T 3.2160 s (+37.49% vs reference plan 2.339 s) | violation sum 2.5e+01 max 1.3e+01 | active rows 21, rank 21
+maze 2, IPOPT (exact Hessian), start reference speed, limits squared: Solve_Succeeded after 120 iterations, 67 s | T 2.4286 s (+3.83% vs reference plan 2.339 s) | violation sum 3.6e-07 max 1.0e-08 | active rows 102, rank 95
+maze 2, IPOPT (exact Hessian), start const3, limits linear rotor rows: Maximum_Iterations_Exceeded after 3000 iterations, 546 s | T 2.6821 s (+14.66% vs reference plan 2.339 s) | violation sum 5.5e+00 max 2.5e+00 | active rows 35, rank 35
