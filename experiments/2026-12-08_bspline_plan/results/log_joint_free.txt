@@ -1,0 +1,9 @@
+maze 2: 3 tight spots -> 3 pieces (one tight spot each, plus fold-back cuts)
+ round 0: 3 pieces, fit Solve_Succeeded (start only), fitted clearance 0.390 m
+  stage B (speed only, path fixed): Solve_Succeeded, 7 rounds, 162 it in all, 0.9 s | last round 39 variables, 7 equalities, 252 inequalities (36 checkpoints) | plan time 4.027 s (dense) | dense violations: motor 0/1040, wall 29/1040, clearance 0.390 m | shortest piece 11.26 m
+  stage C (path + speed, ends free, walls, chunked): piece 2 shrank to 0.038 m (< 0.05 m, the 5 cm check spacing) after 64 chunks, 640 it, 25.9 s: remove it
+  removed piece 2: 3 -> 2 pieces, refit from the maze path
+ round 1: 2 pieces, fit Solve_Succeeded (start only), fitted clearance 0.356 m
+  stage B (speed only, path fixed): Solve_Succeeded, 7 rounds, 98 it in all, 0.5 s | last round 25 variables, 4 equalities, 175 inequalities (25 checkpoints) | plan time 4.057 s (dense) | dense violations: motor 0/1035, wall 31/1035, clearance 0.356 m | shortest piece 24.15 m
+  stage C (path + speed, ends free, walls, chunked): Solve_Succeeded, 33 chunks of 10 steps, 328 it in all, 9.7 s | 84 checkpoints | plan time 3.844 s (dense) | dense violations: motor 0/1039, wall 0/1039, clearance 0.500 m | shortest piece 11.58 m
+  maze 2 done: stage C Solve_Succeeded, 2 rounds, 2 pieces, 37.1 s in all

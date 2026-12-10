@@ -1,0 +1,132 @@
+
+******************************************************************************
+This program contains Ipopt, a library for large-scale nonlinear optimization.
+ Ipopt is released as open source code under the Eclipse Public License (EPL).
+         For more information visit https://github.com/coin-or/Ipopt
+******************************************************************************
+
+maze 2: 3 tight spots -> 3 pieces (one tight spot each, plus fold-back cuts)
+ round 0: 3 pieces, fit Solve_Succeeded (start only), fitted clearance 0.390 m
+    round 0: 0.1 s, Solve_Succeeded, 17 it, T 3.966, L min/max 11.3/27.5, dense motor 113 wall 29
+    round 1: 0.3 s, Solve_Succeeded, 26 it, T 3.977, L min/max 11.3/27.5, dense motor 88 wall 29
+    round 2: 0.5 s, Solve_Succeeded, 21 it, T 3.982, L min/max 11.3/27.5, dense motor 31 wall 29
+    round 3: 0.6 s, Solve_Succeeded, 26 it, T 3.982, L min/max 11.3/27.5, dense motor 14 wall 29
+    round 4: 0.8 s, Solve_Succeeded, 26 it, T 3.983, L min/max 11.3/27.5, dense motor 6 wall 29
+    round 5: 1.0 s, Solve_Succeeded, 25 it, T 3.983, L min/max 11.3/27.5, dense motor 1 wall 29
+    round 6: 1.2 s, Solve_Succeeded, 21 it, T 3.983, L min/max 11.3/27.5, dense motor 0 wall 29
+  stage B (speed only, path fixed): Solve_Succeeded, 7 rounds, 162 it in all, 1.2 s | last round 39 variables, 7 equalities, 252 inequalities (36 checkpoints) | plan time 4.027 s (dense) | dense violations: motor 0/1040, wall 29/1040, clearance 0.390 m | shortest piece 11.26 m
+      piece 0: wall hit t +0.528..+0.795, new t +0.661
+      piece 1: wall hit t -0.061..+0.177, new t +0.061
+      piece 2: wall hit t -0.461..-0.189, new t -0.320
+    round 0: 0.5 s, Solve_Succeeded, 37 it, T 3.910, L min/max 11.4/25.5, dense motor 36 wall 137
+      piece 0: wall hit t +0.529..+0.660, new t +0.595
+      piece 1: wall hit t +0.192..+0.515, new t +0.359
+      piece 2: wall hit t -0.038..+0.151, new t +0.057
+    round 1: 0.9 s, Solve_Succeeded, 25 it, T 3.929, L min/max 8.34/27.5, dense motor 34 wall 96
+      piece 0: wall hit t +0.595..+0.661, new t +0.628
+      piece 1: wall hit t -0.176..+0.059, new t -0.059
+      piece 2: wall hit t -0.315..-0.189, new t -0.248
+    round 2: 1.4 s, Solve_Succeeded, 21 it, T 3.961, L min/max 11.9/27.3, dense motor 29 wall 66
+      piece 0: wall hit t +0.664..+0.794, new t +0.731
+      piece 1: wall hit t +0.188..+0.351, new t +0.269
+      piece 2: wall hit t -0.151..+0.053, new t -0.046
+    round 3: 2.1 s, Solve_Succeeded, 40 it, T 3.928, L min/max 12.2/25.4, dense motor 10 wall 85
+      piece 0: wall hit t +0.528..+0.591, new t +0.560
+      piece 1: wall hit t +0.363..+0.524, new t +0.444
+      piece 2: wall hit t +0.076..+0.182, new t +0.129
+    round 4: 3.0 s, Solve_Succeeded, 54 it, T 3.954, L min/max 6.18/28.5, dense motor 49 wall 49
+      piece 0: wall hit t +0.597..+0.626, new t +0.612
+      piece 1: wall hit t -0.051..+0.060, new t +0.005
+      piece 2: wall hit t -0.164..-0.052, new t -0.104
+    round 5: 3.5 s, Solve_Succeeded, 18 it, T 3.971, L min/max 10.8/27.7, dense motor 1 wall 38
+      piece 0: wall hit t +0.662..+0.727, new t +0.697
+      piece 1: wall hit t +0.526..+0.795, new t +0.667
+      piece 2: wall hit t +0.133..+0.145, new t +0.139
+    round 6: 4.3 s, Solve_Succeeded, 43 it, T 3.937, L min/max 8.51/26.2, dense motor 15 wall 45
+      piece 0: wall hit t +0.664..+0.694, new t +0.679
+      piece 1: wall hit t +0.068..+0.177, new t +0.127
+      piece 2: wall hit t -0.099..-0.077, new t -0.084
+    round 7: 5.0 s, Solve_Succeeded, 27 it, T 3.964, L min/max 11.8/26.6, dense motor 8 wall 27
+      piece 0: wall hit t +0.679..+0.694, new t +0.687
+      piece 2: wall hit t -0.522..-0.431, new t -0.474
+      piece 2: wall hit t +0.355..+0.466, new t +0.411
+    round 8: 8.4 s, Solve_Succeeded, 200 it, T 3.889, L min/max 0.1/26.3, dense motor 54 wall 58
+      piece 0: wall hit t -0.460..-0.372, new t -0.414
+      piece 0: wall hit t -0.170..-0.086, new t -0.128
+      piece 2: wall hit t +0.186..+0.336, new t +0.263
+    round 9: 63.2 s, Maximum_Iterations_Exceeded, 3000 it, T 9.141, L min/max 2.23/28.6, dense motor 38 wall 83
+      piece 0: wall hit t +0.630..+0.659, new t +0.645
+      piece 1: wall hit t +0.679..+0.793, new t +0.736
+      piece 2: wall hit t +0.157..+0.179, new t +0.168
+    round 10: 64.7 s, Solve_Succeeded, 73 it, T 3.951, L min/max 6.95/27.1, dense motor 14 wall 23
+      piece 2: wall hit t +0.424..+0.490, new t +0.457
+    round 11: 125.7 s, Maximum_Iterations_Exceeded, 3000 it, T 4.603, L min/max 0.222/27.1, dense motor 0 wall 19
+      piece 0: wall hit t +0.699..+0.729, new t +0.714
+      piece 1: wall hit t -0.179..-0.064, new t -0.118
+    round 12: 127.5 s, Solve_Succeeded, 66 it, T 3.970, L min/max 9.55/26, dense motor 39 wall 29
+      piece 0: wall hit t +0.560..+0.592, new t +0.578
+      piece 2: wall hit t -0.956..-0.899, new t -0.925
+      piece 2: wall hit t +0.214..+0.260, new t +0.240
+    round 13: 129.9 s, Solve_Succeeded, 84 it, T 3.947, L min/max 4.03/28.3, dense motor 27 wall 32
+      piece 0: wall hit t +0.732..+0.796, new t +0.764
+      piece 2: wall hit t -0.733..-0.670, new t -0.702
+      piece 2: wall hit t +0.264..+0.383, new t +0.323
+    round 14: 132.0 s, Solve_Succeeded, 84 it, T 3.906, L min/max 4.68/25.2, dense motor 13 wall 59
+      piece 0: wall hit t +0.665..+0.677, new t +0.673
+      piece 1: wall hit t +0.222..+0.261, new t +0.242
+      piece 2: wall hit t -0.040..+0.054, new t +0.007
+    round 15: 133.5 s, Solve_Succeeded, 47 it, T 3.963, L min/max 10.3/26.7, dense motor 6 wall 24
+      piece 0: wall hit t -0.455..-0.424, new t -0.440
+      piece 0: wall hit t +0.715..+0.727, new t +0.723
+      piece 2: wall hit t -0.472..-0.429, new t -0.449
+      piece 2: wall hit t +0.426..+0.433, new t +0.429
+    round 16: 219.9 s, Maximum_Iterations_Exceeded, 3000 it, T 5.630, L min/max 0.01/25.8, dense motor 4 wall 28
+      piece 0: wall hit t +0.770..+0.794, new t +0.782
+      piece 2: wall hit t -0.425..-0.376, new t -0.399
+      piece 2: wall hit t +0.440..+0.451, new t +0.448
+    round 17: 228.6 s, Restoration_Failed, 340 it, T 3.904, L min/max 0.0453/26.7, dense motor 0 wall 25
+      piece 1: wall hit t -0.522..-0.185, new t -0.354
+      piece 1: wall hit t +0.530..+0.624, new t +0.579
+      piece 2: wall hit t -0.176..-0.107, new t -0.138
+    round 18: 242.6 s, Solve_Succeeded, 583 it, T 3.736, L min/max 11.4/26.7, dense motor 4 wall 127
+      piece 1: wall hit t -0.648..-0.600, new t -0.623
+      piece 1: wall hit t -0.491..-0.452, new t -0.472
+      piece 1: wall hit t -0.352..-0.332, new t -0.340
+      piece 1: wall hit t -0.181..-0.118, new t -0.150
+    round 19: 274.3 s, Solve_Succeeded, 1254 it, T 7.067, L min/max 1.04/35.1, dense motor 86 wall 64
+      piece 1: wall hit t +0.527..+0.578, new t +0.556
+      piece 2: wall hit t -0.426..-0.411, new t -0.419
+      piece 2: wall hit t +0.430..+0.445, new t +0.438
+    round 20: 305.0 s, Solve_Succeeded, 1226 it, T 3.774, L min/max 10.3/26.4, dense motor 0 wall 18
+      piece 0: wall hit t +0.800..+0.959, new t +0.882
+      piece 2: wall hit t +0.459..+0.494, new t +0.476
+    round 21: 315.9 s, Restoration_Failed, 408 it, T 3.847, L min/max 0.0365/28.3, dense motor 0 wall 49
+      piece 0: wall hit t +0.528..+0.559, new t +0.545
+      piece 2: wall hit t -0.893..-0.824, new t -0.859
+    round 22: 318.6 s, Solve_Succeeded, 97 it, T 3.946, L min/max 2.58/28.9, dense motor 26 wall 25
+      piece 1: wall hit t +0.361..+0.442, new t +0.405
+      piece 2: wall hit t -0.521..-0.501, new t -0.509
+      piece 2: wall hit t +0.396..+0.408, new t +0.404
+    round 23: 330.7 s, Solve_Succeeded, 428 it, T 3.773, L min/max 9.73/24.7, dense motor 15 wall 24
+      piece 0: wall hit t +0.800..+0.878, new t +0.841
+    round 24: 339.3 s, Restoration_Failed, 186 it, T 3.903, L min/max 0.00838/27.5, dense motor 4 wall 20
+      piece 0: wall hit t +0.802..+0.838, new t +0.822
+    round 25: 357.5 s, Infeasible_Problem_Detected, 600 it, T 3.901, L min/max 0.0499/27.2, dense motor 0 wall 10
+      piece 0: wall hit t +0.403..+0.535, new t +0.471
+      piece 0: wall hit t +0.841..+0.955, new t +0.900
+      piece 1: wall hit t +0.458..+0.542, new t +0.542
+      piece 1: wall hit t +0.875..+0.875, new t +0.875
+    round 26: 449.8 s, Maximum_Iterations_Exceeded, 3000 it, T 497.182, L min/max 0.000811/23.5, dense motor 28 wall 63
+      piece 2: wall hit t -0.924..-0.898, new t -0.911
+      piece 2: wall hit t +0.511..+0.524, new t +0.518
+    round 27: 473.0 s, Solve_Succeeded, 670 it, T 3.777, L min/max 9.61/30.8, dense motor 0 wall 14
+      piece 0: wall hit t +0.844..+0.881, new t +0.865
+      piece 1: wall hit t +0.064..+0.122, new t +0.093
+    round 28: 476.5 s, Solve_Succeeded, 69 it, T 3.955, L min/max 11/24, dense motor 20 wall 21
+      piece 2: wall hit t -0.858..-0.823, new t -0.839
+      piece 2: wall hit t -0.182..-0.156, new t -0.169
+      piece 2: wall hit t +0.529..+0.541, new t +0.535
+    round 29: 501.4 s, Solve_Succeeded, 675 it, T 3.777, L min/max 8.48/31.9, dense motor 7 wall 26
+  stage C (path + speed, ends free, walls): Solve_Succeeded, 30 rounds, 19355 it in all, 501.4 s | last round 39 variables, 27 equalities, 1280 inequalities (165 checkpoints) | plan time 3.796 s (dense) | dense violations: motor 7/1011, wall 26/1011, clearance 0.439 m | shortest piece 8.48 m | NOT clean after 50 rounds
+  still hits walls in 1 piece(s): cut there, refit from the maze path
+  maze 2 done: stage C Solve_Succeeded, 1 rounds, 4 pieces, 502.7 s in all | STILL HITS WALLS
