@@ -1,0 +1,5 @@
+case | status, iters, solve s | plan time s | clearance m (required 0.50) | max distance from original path m
+maze 0
+  fixed path        | Solve_Succeeded, 85 it, 1.8 s | 3.981 | 0.470 | 0.010
+  free, cold start  | Solve_Succeeded, 189 it, 5.6 s | 3.875 | 0.334 | 0.978
+  free, warm start  | Solve_Succeeded, 71 it, 1.9 s | 3.875 | 0.334 | 0.978

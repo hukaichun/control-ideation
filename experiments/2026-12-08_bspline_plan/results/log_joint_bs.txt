@@ -1,0 +1,8 @@
+maze 4: 3 pieces before fitting (cut only where it would fold back), original path clearance 0.467 m
+  stage A (fit, cut): Solve_Succeeded, 6 rounds, 1.2 s, 25 pieces, intervals [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  fitted path: max curvature 0.37 1/m (original 1.00), integral k^2 1.73 (original 4.25)
+  stage B (speed only, path fixed): Solve_Succeeded, 43 it, 1.9 s, plan time 8.217 s
+  joints: b1 0.93..1.08 (start 0.92..1.24), |b2| max 0.27, |b3| max 0.10, slide 0.87 m
+  stage C (path + speed, walls): Solve_Succeeded, 77 it, 4.0 s, plan time 7.480 s, clearance 0.492 m, max move from original 1.024 m
+  pieces 25, lengths [5.7, 5.7, 3.1, 3.1, 6.2, 4.0, 4.0, 4.0, 5.9, 5.8, 4.9, 2.5, 0.3, 2.2, 5.1, 2.5, 2.5, 2.0, 2.0, 2.5, 2.7, 2.7, 5.4, 5.7, 7.5] m
+  size: 125 path + 100 speed coefficients, 401 samples, 828 wall constraints

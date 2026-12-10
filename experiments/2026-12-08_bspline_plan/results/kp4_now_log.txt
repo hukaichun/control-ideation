@@ -1,0 +1,237 @@
+
+******************************************************************************
+This program contains Ipopt, a library for large-scale nonlinear optimization.
+ Ipopt is released as open source code under the Eclipse Public License (EPL).
+         For more information visit https://github.com/coin-or/Ipopt
+******************************************************************************
+
+maze 2: 3 tight spots -> 3 pieces (one tight spot each, plus fold-back cuts)
+ round 0: 3 pieces, fit Solve_Succeeded (start only), fitted clearance 0.390 m
+    round 0: 0.1 s, Solve_Succeeded, 17 it, T 3.966, L min/max 11.3/27.5, dense motor 113 wall 29
+    round 1: 0.2 s, Solve_Succeeded, 26 it, T 3.977, L min/max 11.3/27.5, dense motor 88 wall 29
+    round 2: 0.3 s, Solve_Succeeded, 21 it, T 3.982, L min/max 11.3/27.5, dense motor 31 wall 29
+    round 3: 0.5 s, Solve_Succeeded, 26 it, T 3.982, L min/max 11.3/27.5, dense motor 14 wall 29
+    round 4: 0.6 s, Solve_Succeeded, 26 it, T 3.983, L min/max 11.3/27.5, dense motor 6 wall 29
+    round 5: 0.7 s, Solve_Succeeded, 25 it, T 3.983, L min/max 11.3/27.5, dense motor 1 wall 29
+    round 6: 0.9 s, Solve_Succeeded, 21 it, T 3.983, L min/max 11.3/27.5, dense motor 0 wall 29
+  stage B (speed only, path fixed): Solve_Succeeded, 7 rounds, 162 it in all, 0.9 s | last round 39 variables, 7 equalities, 252 inequalities (36 checkpoints) | plan time 4.027 s (dense) | dense violations: motor 0/1040, wall 29/1040, clearance 0.390 m | shortest piece 11.26 m
+      piece 1: wall hit t -0.007..+0.171, new t +0.082
+    chunk 0: 0.2 s, Maximum_Iterations_Exceeded, 10 it, T 4.046, L min/max 12.1/25.6, dense motor 0 wall 27, +1 checkpoints (37)
+      piece 0: wall hit t +0.801..+0.959, new t +0.882
+      piece 1: wall hit t +0.097..+0.177, new t +0.137
+      piece 2: wall hit t -0.457..-0.215, new t -0.332
+    chunk 1: 0.4 s, Maximum_Iterations_Exceeded, 20 it, T 3.924, L min/max 11.1/23.3, dense motor 17 wall 81, +4 checkpoints (41)
+      piece 1: wall hit t +0.832..+0.838, new t +0.838
+    chunk 2: 0.7 s, Maximum_Iterations_Exceeded, 30 it, T 4.265, L min/max 10.7/25.2, dense motor 0 wall 2, +1 checkpoints (42)
+      piece 0: wall hit t +0.528..+0.795, new t +0.661
+      piece 2: wall hit t -0.507..-0.335, new t -0.421
+    chunk 3: 0.9 s, Maximum_Iterations_Exceeded, 40 it, T 3.931, L min/max 10.4/25.5, dense motor 11 wall 88, +3 checkpoints (45)
+      piece 0: wall hit t +0.676..+0.786, new t +0.731
+      piece 1: wall hit t -0.144..-0.026, new t -0.085
+    chunk 4: 1.2 s, Maximum_Iterations_Exceeded, 50 it, T 3.998, L min/max 9.69/25.5, dense motor 0 wall 50, +2 checkpoints (47)
+      piece 1: wall hit t +0.548..+0.765, new t +0.659
+    chunk 5: 1.4 s, Maximum_Iterations_Exceeded, 60 it, T 4.121, L min/max 9.15/23.7, dense motor 0 wall 44, +1 checkpoints (48)
+      piece 0: wall hit t +0.911..+0.959, new t +0.937
+      piece 1: wall hit t -0.010..+0.064, new t +0.030
+      piece 1: wall hit t +0.677..+0.746, new t +0.711
+    chunk 6: 1.7 s, Maximum_Iterations_Exceeded, 70 it, T 3.997, L min/max 9.15/23, dense motor 0 wall 43, +3 checkpoints (51)
+      piece 0: wall hit t +0.971..+0.998, new t +0.984
+      piece 1: wall hit t -0.998..-0.968, new t -0.981
+      piece 1: wall hit t -0.078..-0.023, new t -0.049
+    chunk 7: 2.0 s, Maximum_Iterations_Exceeded, 80 it, T 3.949, L min/max 6.38/23.6, dense motor 13 wall 29, +4 checkpoints (55)
+      piece 1: wall hit t -0.030..+0.026, new t +0.000
+    chunk 8: 2.3 s, Maximum_Iterations_Exceeded, 90 it, T 3.951, L min/max 7.2/23.1, dense motor 28 wall 14, +3 checkpoints (58)
+      piece 1: wall hit t -0.938..-0.805, new t -0.869
+    chunk 9: 2.6 s, Maximum_Iterations_Exceeded, 100 it, T 3.931, L min/max 6.73/24.9, dense motor 0 wall 34, +1 checkpoints (59)
+      piece 1: wall hit t +0.861..+0.942, new t +0.902
+    chunk 10: 2.9 s, Maximum_Iterations_Exceeded, 110 it, T 4.143, L min/max 6.04/26.9, dense motor 0 wall 23, +1 checkpoints (60)
+      piece 1: wall hit t -0.774..-0.632, new t -0.703
+    chunk 11: 3.2 s, Maximum_Iterations_Exceeded, 120 it, T 3.920, L min/max 4.98/29.4, dense motor 29 wall 43, +2 checkpoints (62)
+      piece 1: wall hit t -0.682..-0.533, new t -0.608
+    chunk 12: 3.5 s, Maximum_Iterations_Exceeded, 130 it, T 4.075, L min/max 4.3/32.2, dense motor 0 wall 49, +1 checkpoints (63)
+      piece 1: wall hit t -0.600..-0.527, new t -0.563
+      piece 1: wall hit t +0.060..+0.074, new t +0.069
+    chunk 13: 3.9 s, Maximum_Iterations_Exceeded, 140 it, T 3.892, L min/max 1.92/35.6, dense motor 0 wall 33, +2 checkpoints (65)
+      piece 1: wall hit t -0.561..-0.533, new t -0.547
+    chunk 14: 4.2 s, Maximum_Iterations_Exceeded, 150 it, T 3.918, L min/max 1.61/36.3, dense motor 0 wall 11, +1 checkpoints (66)
+      piece 1: wall hit t +0.412..+0.414, new t +0.414
+    chunk 15: 4.5 s, Maximum_Iterations_Exceeded, 160 it, T 3.927, L min/max 0.451/37.6, dense motor 0 wall 2, +1 checkpoints (67)
+    chunk 16: 4.9 s, Maximum_Iterations_Exceeded, 170 it, T 4.137, L min/max 0.162/38, dense motor 0 wall 0, +0 checkpoints (67)
+      piece 1: wall hit t +0.396..+0.407, new t +0.401
+    chunk 17: 5.2 s, Maximum_Iterations_Exceeded, 180 it, T 4.115, L min/max 0.115/38, dense motor 0 wall 5, +1 checkpoints (68)
+      piece 1: wall hit t +0.037..+0.042, new t +0.039
+    chunk 18: 5.6 s, Maximum_Iterations_Exceeded, 190 it, T 4.011, L min/max 0.0754/38, dense motor 4 wall 3, +1 checkpoints (69)
+    chunk 19: 6.2 s, Maximum_Iterations_Exceeded, 200 it, T 4.013, L min/max 0.0649/38, dense motor 4 wall 0, +0 checkpoints (69)
+    chunk 20: 6.5 s, Maximum_Iterations_Exceeded, 210 it, T 4.076, L min/max 0.206/37.8, dense motor 5 wall 0, +0 checkpoints (69)
+      piece 1: wall hit t -0.538..-0.533, new t -0.535
+    chunk 21: 6.9 s, Maximum_Iterations_Exceeded, 220 it, T 4.042, L min/max 1.49/36.7, dense motor 0 wall 3, +1 checkpoints (70)
+    chunk 22: 7.3 s, Maximum_Iterations_Exceeded, 230 it, T 4.012, L min/max 0.394/37.7, dense motor 1 wall 0, +0 checkpoints (70)
+    chunk 23: 7.6 s, Maximum_Iterations_Exceeded, 240 it, T 4.011, L min/max 0.389/37.8, dense motor 0 wall 0, +0 checkpoints (70)
+    chunk 24: 8.0 s, Maximum_Iterations_Exceeded, 250 it, T 4.016, L min/max 0.906/37.5, dense motor 0 wall 0, +0 checkpoints (70)
+    chunk 25: 8.3 s, Maximum_Iterations_Exceeded, 260 it, T 3.955, L min/max 0.222/38.2, dense motor 5 wall 0, +0 checkpoints (70)
+    chunk 26: 8.7 s, Maximum_Iterations_Exceeded, 270 it, T 3.953, L min/max 0.256/38.1, dense motor 0 wall 0, +0 checkpoints (70)
+    chunk 27: 9.1 s, Maximum_Iterations_Exceeded, 280 it, T 3.946, L min/max 0.146/38.2, dense motor 28 wall 0, +1 checkpoints (71)
+    chunk 28: 9.4 s, Maximum_Iterations_Exceeded, 290 it, T 3.977, L min/max 0.0745/38.4, dense motor 4 wall 0, +0 checkpoints (71)
+      piece 1: wall hit t +0.042..+0.060, new t +0.052
+    chunk 29: 9.8 s, Maximum_Iterations_Exceeded, 300 it, T 3.950, L min/max 0.107/38.4, dense motor 4 wall 8, +1 checkpoints (72)
+    chunk 30: 10.5 s, Maximum_Iterations_Exceeded, 310 it, T 3.964, L min/max 0.129/38.4, dense motor 4 wall 0, +0 checkpoints (72)
+    chunk 31: 10.9 s, Maximum_Iterations_Exceeded, 320 it, T 3.949, L min/max 0.122/38.4, dense motor 0 wall 0, +0 checkpoints (72)
+    chunk 32: 11.2 s, Maximum_Iterations_Exceeded, 330 it, T 3.962, L min/max 0.0727/38.6, dense motor 4 wall 0, +0 checkpoints (72)
+    chunk 33: 11.6 s, Maximum_Iterations_Exceeded, 340 it, T 3.956, L min/max 0.142/38.5, dense motor 4 wall 0, +0 checkpoints (72)
+    chunk 34: 12.3 s, Maximum_Iterations_Exceeded, 350 it, T 3.959, L min/max 0.131/38.6, dense motor 4 wall 0, +0 checkpoints (72)
+    chunk 35: 12.7 s, Maximum_Iterations_Exceeded, 360 it, T 3.955, L min/max 0.0895/38.6, dense motor 4 wall 0, +0 checkpoints (72)
+    chunk 36: 13.1 s, Maximum_Iterations_Exceeded, 370 it, T 3.963, L min/max 0.159/38.5, dense motor 4 wall 0, +0 checkpoints (72)
+    chunk 37: 13.5 s, Maximum_Iterations_Exceeded, 380 it, T 3.957, L min/max 0.165/38.5, dense motor 4 wall 0, +0 checkpoints (72)
+    chunk 38: 13.8 s, Maximum_Iterations_Exceeded, 390 it, T 4.006, L min/max 0.107/38.5, dense motor 4 wall 0, +0 checkpoints (72)
+      piece 1: wall hit t -0.523..-0.521, new t -0.521
+    chunk 39: 14.2 s, Maximum_Iterations_Exceeded, 400 it, T 3.973, L min/max 0.413/38.3, dense motor 9 wall 2, +1 checkpoints (73)
+      piece 1: wall hit t +0.421..+0.421, new t +0.421
+    chunk 40: 14.5 s, Maximum_Iterations_Exceeded, 410 it, T 3.975, L min/max 0.47/38.2, dense motor 10 wall 5, +1 checkpoints (74)
+      piece 1: wall hit t +0.445..+0.477, new t +0.461
+    chunk 41: 14.9 s, Maximum_Iterations_Exceeded, 420 it, T 3.977, L min/max 1.58/37.2, dense motor 4 wall 13, +2 checkpoints (76)
+      piece 1: wall hit t -0.518..-0.483, new t -0.499
+      piece 1: wall hit t +0.446..+0.460, new t +0.454
+    chunk 42: 15.3 s, Maximum_Iterations_Exceeded, 430 it, T 3.919, L min/max 1.23/37.8, dense motor 0 wall 20, +2 checkpoints (78)
+      piece 1: wall hit t -0.473..-0.377, new t -0.425
+    chunk 43: 15.7 s, Maximum_Iterations_Exceeded, 440 it, T 3.914, L min/max 1.91/39.4, dense motor 2 wall 39, +2 checkpoints (80)
+      piece 1: wall hit t -0.413..-0.339, new t -0.375
+      piece 1: wall hit t +0.143..+0.176, new t +0.160
+    chunk 44: 16.1 s, Maximum_Iterations_Exceeded, 450 it, T 4.019, L min/max 0.656/42.3, dense motor 0 wall 47, +2 checkpoints (82)
+      piece 1: wall hit t -0.373..-0.274, new t -0.323
+      piece 1: wall hit t +0.490..+0.517, new t +0.503
+    chunk 45: 16.5 s, Maximum_Iterations_Exceeded, 460 it, T 4.135, L min/max 0.505/44.4, dense motor 5 wall 58, +2 checkpoints (84)
+      piece 1: wall hit t -0.310..-0.276, new t -0.292
+      piece 1: wall hit t +0.187..+0.219, new t +0.203
+    chunk 46: 17.0 s, Maximum_Iterations_Exceeded, 470 it, T 4.308, L min/max 0.554/44.8, dense motor 0 wall 31, +2 checkpoints (86)
+      piece 1: wall hit t +0.506..+0.524, new t +0.515
+    chunk 47: 17.4 s, Maximum_Iterations_Exceeded, 480 it, T 4.322, L min/max 0.631/44.8, dense motor 0 wall 30, +1 checkpoints (87)
+    chunk 48: 17.9 s, Maximum_Iterations_Exceeded, 490 it, T 4.513, L min/max 0.967/44.6, dense motor 0 wall 0, +0 checkpoints (87)
+      piece 1: wall hit t -0.287..-0.200, new t -0.242
+      piece 1: wall hit t +0.287..+0.368, new t +0.329
+      piece 1: wall hit t +0.870..+0.887, new t +0.880
+    chunk 49: 18.3 s, Maximum_Iterations_Exceeded, 500 it, T 4.153, L min/max 4.98/40.3, dense motor 0 wall 78, +3 checkpoints (90)
+      piece 1: wall hit t -0.291..-0.272, new t -0.282
+      piece 1: wall hit t +0.235..+0.311, new t +0.274
+    chunk 50: 18.8 s, Maximum_Iterations_Exceeded, 510 it, T 4.057, L min/max 3.86/40.8, dense motor 0 wall 41, +2 checkpoints (92)
+      piece 1: wall hit t -0.311..-0.301, new t -0.306
+      piece 1: wall hit t +0.224..+0.271, new t +0.249
+    chunk 51: 19.2 s, Maximum_Iterations_Exceeded, 520 it, T 4.026, L min/max 3.51/40.4, dense motor 0 wall 25, +2 checkpoints (94)
+      piece 1: wall hit t +0.541..+0.592, new t +0.566
+    chunk 52: 19.7 s, Maximum_Iterations_Exceeded, 530 it, T 4.001, L min/max 3.41/38.8, dense motor 0 wall 21, +1 checkpoints (95)
+      piece 1: wall hit t -0.368..-0.330, new t -0.348
+    chunk 53: 20.2 s, Maximum_Iterations_Exceeded, 540 it, T 4.015, L min/max 3.13/39.5, dense motor 0 wall 16, +1 checkpoints (96)
+      piece 1: wall hit t -0.372..-0.352, new t -0.362
+      piece 1: wall hit t +0.205..+0.220, new t +0.213
+    chunk 54: 20.6 s, Maximum_Iterations_Exceeded, 550 it, T 3.939, L min/max 3.39/38.8, dense motor 0 wall 16, +2 checkpoints (98)
+      piece 1: wall hit t -0.422..-0.381, new t -0.400
+    chunk 55: 21.1 s, Maximum_Iterations_Exceeded, 560 it, T 3.897, L min/max 4.21/36.6, dense motor 0 wall 16, +1 checkpoints (99)
+    chunk 56: 21.6 s, Maximum_Iterations_Exceeded, 570 it, T 3.870, L min/max 4.31/35.6, dense motor 0 wall 0, +0 checkpoints (99)
+      piece 1: wall hit t -0.498..-0.428, new t -0.463
+      piece 1: wall hit t +0.141..+0.149, new t +0.146
+    chunk 57: 22.1 s, Maximum_Iterations_Exceeded, 580 it, T 3.817, L min/max 2.77/36.9, dense motor 0 wall 31, +2 checkpoints (101)
+      piece 1: wall hit t -0.453..-0.430, new t -0.440
+    chunk 58: 22.6 s, Maximum_Iterations_Exceeded, 590 it, T 3.984, L min/max 1.47/39, dense motor 0 wall 10, +1 checkpoints (102)
+      piece 1: wall hit t -0.461..-0.444, new t -0.451
+      piece 1: wall hit t +0.086..+0.129, new t +0.109
+    chunk 59: 23.1 s, Maximum_Iterations_Exceeded, 600 it, T 3.954, L min/max 0.541/40, dense motor 0 wall 26, +2 checkpoints (104)
+      piece 1: wall hit t +0.091..+0.108, new t +0.100
+      piece 1: wall hit t +0.438..+0.445, new t +0.443
+    chunk 60: 23.6 s, Maximum_Iterations_Exceeded, 610 it, T 3.947, L min/max 0.221/40.3, dense motor 5 wall 12, +2 checkpoints (106)
+    chunk 61: 24.3 s, Maximum_Iterations_Exceeded, 620 it, T 3.946, L min/max 0.122/40.4, dense motor 0 wall 18, +0 checkpoints (106)
+    chunk 62: 25.3 s, Maximum_Iterations_Exceeded, 630 it, T 3.946, L min/max 0.096/40.4, dense motor 0 wall 18, +0 checkpoints (106)
+      piece 1: wall hit t +0.430..+0.443, new t +0.438
+    chunk 63: 25.9 s, Maximum_Iterations_Exceeded, 640 it, T 3.972, L min/max 0.0376/40.4, dense motor 4 wall 17, +1 checkpoints (107)
+  stage C (path + speed, ends free, walls, chunked): piece 2 shrank to 0.038 m (< 0.05 m, the 5 cm check spacing) after 64 chunks, 640 it, 25.9 s: remove it
+  removed piece 2: 3 -> 2 pieces, refit from the maze path
+ round 1: 2 pieces, fit Solve_Succeeded (start only), fitted clearance 0.356 m
+    round 0: 0.1 s, Solve_Succeeded, 13 it, T 4.004, L min/max 24.2/27.5, dense motor 154 wall 31
+    round 1: 0.1 s, Solve_Succeeded, 16 it, T 4.010, L min/max 24.2/27.5, dense motor 78 wall 31
+    round 2: 0.2 s, Solve_Succeeded, 14 it, T 4.011, L min/max 24.2/27.5, dense motor 38 wall 31
+    round 3: 0.3 s, Solve_Succeeded, 13 it, T 4.012, L min/max 24.2/27.5, dense motor 9 wall 31
+    round 4: 0.3 s, Solve_Succeeded, 14 it, T 4.012, L min/max 24.2/27.5, dense motor 4 wall 31
+    round 5: 0.4 s, Solve_Succeeded, 14 it, T 4.012, L min/max 24.2/27.5, dense motor 1 wall 31
+    round 6: 0.5 s, Solve_Succeeded, 14 it, T 4.012, L min/max 24.2/27.5, dense motor 0 wall 31
+  stage B (speed only, path fixed): Solve_Succeeded, 7 rounds, 98 it in all, 0.5 s | last round 25 variables, 4 equalities, 175 inequalities (25 checkpoints) | plan time 4.057 s (dense) | dense violations: motor 0/1035, wall 31/1035, clearance 0.356 m | shortest piece 24.15 m
+      piece 0: wall hit t +0.532..+0.795, new t +0.665
+      piece 1: wall hit t -0.480..-0.290, new t -0.385
+      piece 1: wall hit t +0.362..+0.484, new t +0.423
+    chunk 0: 0.2 s, Maximum_Iterations_Exceeded, 10 it, T 3.934, L min/max 25.5/26.2, dense motor 11 wall 152, +4 checkpoints (29)
+      piece 1: wall hit t -0.100..+0.067, new t -0.017
+    chunk 1: 0.3 s, Maximum_Iterations_Exceeded, 20 it, T 4.116, L min/max 24/27.7, dense motor 0 wall 41, +1 checkpoints (30)
+      piece 1: wall hit t +0.004..+0.166, new t +0.085
+    chunk 2: 0.5 s, Maximum_Iterations_Exceeded, 30 it, T 4.232, L min/max 25/27, dense motor 0 wall 45, +1 checkpoints (31)
+      piece 0: wall hit t +0.797..+0.906, new t +0.852
+      piece 1: wall hit t +0.116..+0.180, new t +0.148
+    chunk 3: 0.7 s, Maximum_Iterations_Exceeded, 40 it, T 3.983, L min/max 23.9/28, dense motor 0 wall 46, +2 checkpoints (33)
+      piece 0: wall hit t +0.899..+0.942, new t +0.920
+      piece 1: wall hit t -0.347..-0.211, new t -0.277
+    chunk 4: 0.9 s, Maximum_Iterations_Exceeded, 50 it, T 3.987, L min/max 23.2/28.8, dense motor 0 wall 51, +2 checkpoints (35)
+      piece 0: wall hit t +0.854..+0.918, new t +0.888
+      piece 1: wall hit t -0.353..-0.279, new t -0.314
+      piece 1: wall hit t +0.437..+0.522, new t +0.480
+    chunk 5: 1.0 s, Maximum_Iterations_Exceeded, 60 it, T 3.958, L min/max 23.6/28.3, dense motor 66 wall 63, +5 checkpoints (40)
+    chunk 6: 1.3 s, Maximum_Iterations_Exceeded, 70 it, T 3.987, L min/max 23.1/28.9, dense motor 0 wall 0, +0 checkpoints (40)
+      piece 0: wall hit t +0.924..+0.959, new t +0.941
+      piece 1: wall hit t -0.302..-0.278, new t -0.288
+      piece 1: wall hit t +0.481..+0.509, new t +0.495
+    chunk 7: 1.5 s, Maximum_Iterations_Exceeded, 80 it, T 3.966, L min/max 23/29, dense motor 24 wall 26, +4 checkpoints (44)
+      piece 0: wall hit t +0.966..+0.998, new t +0.984
+      piece 1: wall hit t -0.998..-0.961, new t -0.978
+      piece 1: wall hit t -0.265..-0.245, new t -0.255
+      piece 1: wall hit t +0.496..+0.519, new t +0.509
+    chunk 8: 1.7 s, Maximum_Iterations_Exceeded, 90 it, T 3.953, L min/max 22.2/29.8, dense motor 0 wall 35, +4 checkpoints (48)
+    chunk 9: 1.9 s, Maximum_Iterations_Exceeded, 100 it, T 3.992, L min/max 19.6/32.5, dense motor 0 wall 33, +0 checkpoints (48)
+      piece 1: wall hit t -0.930..-0.803, new t -0.865
+    chunk 10: 2.2 s, Maximum_Iterations_Exceeded, 110 it, T 3.926, L min/max 19.7/32.2, dense motor 80 wall 42, +3 checkpoints (51)
+      piece 1: wall hit t -0.831..-0.798, new t -0.813
+      piece 1: wall hit t -0.180..-0.067, new t -0.122
+      piece 1: wall hit t +0.527..+0.575, new t +0.551
+    chunk 11: 2.4 s, Maximum_Iterations_Exceeded, 120 it, T 3.907, L min/max 19.3/32.8, dense motor 48 wall 67, +5 checkpoints (56)
+      piece 1: wall hit t -0.759..-0.687, new t -0.722
+      piece 1: wall hit t -0.098..-0.061, new t -0.078
+    chunk 12: 2.7 s, Maximum_Iterations_Exceeded, 130 it, T 4.098, L min/max 17.4/34.6, dense motor 0 wall 40, +2 checkpoints (58)
+      piece 1: wall hit t -0.718..-0.530, new t -0.623
+      piece 1: wall hit t -0.008..+0.032, new t +0.013
+    chunk 13: 3.0 s, Maximum_Iterations_Exceeded, 140 it, T 3.813, L min/max 14/37.7, dense motor 15 wall 88, +3 checkpoints (61)
+      piece 1: wall hit t -0.590..-0.527, new t -0.559
+    chunk 14: 3.3 s, Maximum_Iterations_Exceeded, 150 it, T 4.524, L min/max 13.8/38.2, dense motor 0 wall 25, +1 checkpoints (62)
+      piece 1: wall hit t +0.019..+0.073, new t +0.047
+    chunk 15: 3.6 s, Maximum_Iterations_Exceeded, 160 it, T 4.146, L min/max 12.9/39.1, dense motor 15 wall 22, +2 checkpoints (64)
+      piece 1: wall hit t -0.521..-0.400, new t -0.460
+    chunk 16: 3.9 s, Maximum_Iterations_Exceeded, 170 it, T 3.859, L min/max 10.4/41.4, dense motor 0 wall 51, +1 checkpoints (65)
+      piece 1: wall hit t +0.094..+0.142, new t +0.118
+    chunk 17: 4.2 s, Maximum_Iterations_Exceeded, 180 it, T 4.524, L min/max 9.24/42.3, dense motor 0 wall 21, +1 checkpoints (66)
+      piece 1: wall hit t -0.459..-0.403, new t -0.430
+      piece 1: wall hit t +0.089..+0.115, new t +0.103
+    chunk 18: 4.6 s, Maximum_Iterations_Exceeded, 190 it, T 3.844, L min/max 10.1/41.6, dense motor 1 wall 36, +3 checkpoints (69)
+      piece 1: wall hit t -0.456..-0.434, new t -0.444
+    chunk 19: 4.9 s, Maximum_Iterations_Exceeded, 200 it, T 3.895, L min/max 10.8/41.1, dense motor 0 wall 10, +1 checkpoints (70)
+      piece 1: wall hit t +0.080..+0.080, new t +0.080
+    chunk 20: 5.2 s, Maximum_Iterations_Exceeded, 210 it, T 3.874, L min/max 11.2/40.7, dense motor 0 wall 1, +1 checkpoints (71)
+      piece 1: wall hit t -0.523..-0.461, new t -0.491
+      piece 1: wall hit t +0.050..+0.078, new t +0.065
+    chunk 21: 5.6 s, Maximum_Iterations_Exceeded, 220 it, T 3.804, L min/max 12/39.9, dense motor 0 wall 38, +2 checkpoints (73)
+      piece 1: wall hit t -0.490..-0.460, new t -0.475
+      piece 1: wall hit t +0.066..+0.076, new t +0.071
+    chunk 22: 5.9 s, Maximum_Iterations_Exceeded, 230 it, T 3.820, L min/max 11.6/40.3, dense motor 0 wall 18, +2 checkpoints (75)
+      piece 1: wall hit t -0.490..-0.478, new t -0.483
+    chunk 23: 6.3 s, Maximum_Iterations_Exceeded, 240 it, T 3.824, L min/max 11.9/40.1, dense motor 0 wall 6, +1 checkpoints (76)
+      piece 1: wall hit t -0.489..-0.484, new t -0.486
+    chunk 24: 6.6 s, Maximum_Iterations_Exceeded, 250 it, T 3.826, L min/max 12/40, dense motor 0 wall 3, +1 checkpoints (77)
+      piece 1: wall hit t -0.479..-0.479, new t -0.479
+      piece 1: wall hit t +0.068..+0.068, new t +0.068
+    chunk 25: 7.0 s, Maximum_Iterations_Exceeded, 260 it, T 3.828, L min/max 11.8/40.2, dense motor 0 wall 2, +2 checkpoints (79)
+      piece 1: wall hit t -0.472..-0.467, new t -0.470
+    chunk 26: 7.4 s, Maximum_Iterations_Exceeded, 270 it, T 3.832, L min/max 11.5/40.4, dense motor 0 wall 3, +1 checkpoints (80)
+      piece 1: wall hit t -0.473..-0.471, new t -0.471
+    chunk 27: 7.8 s, Solve_Succeeded, 280 it, T 3.825, L min/max 11.6/40.3, dense motor 0 wall 2, +1 checkpoints (81)
+      piece 1: wall hit t -0.473..-0.473, new t -0.473
+    chunk 28: 8.1 s, Maximum_Iterations_Exceeded, 290 it, T 3.825, L min/max 11.6/40.3, dense motor 0 wall 1, +1 checkpoints (82)
+      piece 1: wall hit t +0.073..+0.075, new t +0.075
+    chunk 29: 8.5 s, Maximum_Iterations_Exceeded, 300 it, T 3.825, L min/max 11.5/40.4, dense motor 0 wall 2, +1 checkpoints (83)
+      piece 1: wall hit t +0.073..+0.073, new t +0.073
+    chunk 30: 8.9 s, Maximum_Iterations_Exceeded, 310 it, T 3.825, L min/max 11.6/40.4, dense motor 0 wall 1, +1 checkpoints (84)
+    chunk 31: 9.4 s, Maximum_Iterations_Exceeded, 320 it, T 3.825, L min/max 11.5/40.4, dense motor 0 wall 0, +0 checkpoints (84)
+    chunk 32: 9.7 s, Solve_Succeeded, 328 it, T 3.825, L min/max 11.6/40.3, dense motor 0 wall 0, +0 checkpoints (84)
+  stage C (path + speed, ends free, walls, chunked): Solve_Succeeded, 33 chunks of 10 steps, 328 it in all, 9.7 s | 84 checkpoints | plan time 3.844 s (dense) | dense violations: motor 0/1039, wall 0/1039, clearance 0.500 m | shortest piece 11.58 m
+  maze 2 done: stage C Solve_Succeeded, 2 rounds, 2 pieces, 37.1 s in all
